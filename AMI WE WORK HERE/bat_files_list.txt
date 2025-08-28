@@ -1,0 +1,20 @@
+!_AmimultClient_Automates.bat
+!_AmimultClient_Automates_History.bat
+%%% - percentage more columns (2 columns ).bat
+1 Batch Controller Prepare - History.bat
+1 Batch Controller Prepare.bat
+1. AmimultClient.bat
+1. AmimultClient_Analyze.bat
+1. AmimultClient_history.bat
+Batch_tester_Batch_Control.bat
+Batch_tester_Batch_Control_History.bat
+Build Batch_Control_History - dynamic - - set times --.bat
+Build Batch_Control_History - dynamic -4-.bat
+Build Flags File For Use.bat
+Copy_AmimultClient .bat
+Email_Test_Batch_Control.bat
+FLAG VIEW.bat
+batch_percentage_calculation %%% -  no healprs.bat
+move_and_filter_folders_args_test_of_skips_new.bat
+original - 1. AmimultClient.bat
+run_roy_pump_forever.bat

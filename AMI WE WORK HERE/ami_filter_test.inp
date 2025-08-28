@@ -1,0 +1,2 @@
+npts,   dt,      wpre,   zpre,   wtrk,   ztrk,   wpos,   zpos,   dtpr,    plim1,    plim2,   ifilt  iprefilt
+400  0.0009d0    0.0d0   0.7d0  100.0d0  0.9d0   0.0d0   0.9d0   0.005  1.008    1.008    -2  0  60
