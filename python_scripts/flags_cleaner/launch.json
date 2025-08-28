@@ -1,0 +1,15 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+      {
+        "name": "Python: dt_sequence",
+        "type": "python",
+        "request": "launch",
+        "program": "${workspaceFolder}/dt_sequence.py",  // Adjust path if needed
+        "console": "integratedTerminal",
+        "args": ["gavrielmn@gmail.com"],
+        "justMyCode": true
+      }
+    ]
+  }
+  
